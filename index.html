@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Livro de São Cipriano - O Grimório do Ocultismo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Lato', sans-serif;
+            background-color: #0D0D0D;
+            color: #F1F1F1;
+            overflow-x: hidden;
+        }
+        .title-font {
+            font-family: 'Cinzel', serif;
+        }
+        .bg-mystic {
+            background-color: #2E003E;
+        }
+        .text-gold {
+            color: #FFD700;
+        }
+        .border-gold {
+            border-color: #FFD700;
+        }
+        .glow-on-hover {
+            transition: all 0.3s ease;
+        }
+        .glow-on-hover:hover {
+            box-shadow: 0 0 15px #FFD700, 0 0 25px rgba(255, 215, 0, 0.5);
+        }
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.6; }
+            100% { opacity: 1; }
+        }
+        .book-glow {
+            filter: drop-shadow(0 0 15px rgba(255, 215, 0, 0.7));
+            transition: all 0.5s ease;
+        }
+        .book-glow:hover {
+            filter: drop-shadow(0 0 25px rgba(255, 215, 0, 0.9));
+        }
+        .testimonial-card {
+            background: linear-gradient(135deg, rgba(46, 0, 62, 0.8) 0%, rgba(13, 13, 13, 0.9) 100%);
+            border-top: 2px solid #FFD700;
+        }
+        .floating {
+            animation: floating 6s ease-in-out infinite;
+        }
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+        .occult-symbol {
+            position: absolute;
+            opacity: 0.05;
+            z-index: 0;
+        }
+    </style>
+</head>
+<body class="relative">
+    <!-- Elementos de fundo místico -->
+    <img src="https://placehold.co/600x600/2E003E/FFD700" alt="Símbolo ocultista em forma de pentagrama dourado com detalhes complexos" class="occult-symbol top-20 -left-40 w-80 h-80 rotate-45">
+    <img src="https://placehold.co/400x400/2E003E/FFD700" alt="Círculo mágico antigo com runas e inscrições misteriosas" class="occult-symbol bottom-40 -right-50 w-60 h-60 opacity-80">
+    
+    <!-- Barra de navegação -->
+    <nav class="bg-black bg-opacity-80 py-4 px-6 sticky top-0 z-50 border-b border-gold">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center">
+                <span class="title-font text-xl text-gold">SANCTUS CYPRIANUS</span>
+            </div>
+            <div class="hidden md:flex space-x-6">
+                <a href="#livro" class="text-white hover:text-gold transition">O Livro</a>
+                <a href="#conteudo" class="text-white hover:text-gold transition">Conteúdo</a>
+                <a href="#depoimentos" class="text-white hover:text-gold transition">Depoimentos</a>
+                <a href="#garantia" class="text-white hover:text-gold transition">Garantia</a>
+            </div>
+            <div class="flex items-center">
+                <span class="text-xs bg-red-700 text-white px-2 py-1 rounded mr-3"></span>
+                <button class="bg-gold text-black px-4 py-2 rounded glow-on-hover hidden md:block">ADQUIRIR</button>
+                <button class="md:hidden">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+ 
+<!-- Seção Sobre o Livro -->
+<section id="livro" class="py-16 px-6 bg-black bg-opacity-70">
+  <div class="container mx-auto">
+    <h2 class="title-font text-3xl md:text-4xl text-center text-gold mb-12 leading-tight">
+      🕯️ Rituais Ocultos de São Cipriano
+    </h2>
+    
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+      <!-- Texto e Benefícios -->
+      <div>
+        <!-- Problema -->
+        <p class="mb-4 text-lg text-white">
+        
+        </p>
+
+        <!-- Solução -->
+        <p class="mb-6 text-lg text-white">
+          O <span class="text-gold font-bold">Livro de São Cipriano</span> contém feitiços e rituais reais que há séculos ajudam pessoas a conquistar dinheiro, amor e proteção espiritual.
+        </p>
+
+        <!-- Lista de Resultados -->
+        <ul class="space-y-4 text-white">
+          <li class="flex items-start">
+            <span class="text-gold mr-3">✧</span>
+            <span>Ritual do Ouro para atrair dinheiro inesperado</span>
+          </li>
+          <li class="flex items-start">
+            <span class="text-gold mr-3">✧</span>
+            <span>Feitiço da Amarração para reconquistar alguém amado</span>
+          </li>
+          <li class="flex items-start">
+            <span class="text-gold mr-3">✧</span>
+            <span>Proteção contra inveja, olho gordo e espíritos obsessores</span>
+          </li>
+          <li class="flex items-start">
+            <span class="text-gold mr-3">✧</span>
+            <span>Instruções passo a passo — até iniciantes conseguem fazer</span>
+          </li>
+          <li class="flex items-start">
+            <span class="text-gold mr-3">✧</span>
+            <span>Entrega imediata após a compra</span>
+          </li>
+        </ul>
+
+        <!-- Prova social -->
+        <p class="mt-6 text-yellow-300 italic text-sm">
+          “Fiz o ritual da vela dourada e no mesmo fim de semana consegui um novo trabalho.”  
+          <br>– Vanessa L., Rio de Janeiro
+        </p>
+      </div>
+
+      <!-- Imagem do Livro com Selo -->
+      <div class="relative z-10 flex justify-center">
+        <div class="relative">
+          <img src="C:\Users\kevin\Music\SAO CIPRI\ChatGPT Image 6 de ago. de 2025, 21_45_13.png" alt="Capa do Livro de São Cipriano" class="book-glow max-h-96 md:max-h-full rounded-lg border-4 border-yellow-500 shadow-xl">
+          <div class="absolute -bottom-6 -right-6 bg-red-600 text-white px-3 py-1 rotate-6 font-bold rounded shadow-lg animate-pulse">
+            ⏳ Só hoje: R$9,90
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Selo de mais vendido -->
+    <div class="mt-12">
+      <div class="bg-black bg-opacity-70 border border-yellow-500 rounded-md py-2 px-4 text-center max-w-sm mx-auto shadow-md">
+        <p class="text-yellow-400 font-semibold text-sm sm:text-base">
+          ⭐ Mais de 10.000 exemplares vendidos no Brasil ⭐
+        </p>
+      </div>
+    </div>
+
+    <!-- Botões -->
+    <div class="flex flex-col sm:flex-row sm:space-x-4 space-y-4 sm:space-y-0 text-center mt-10">
+      
+      <!-- Botão de Compra -->
+      <a href="#comprar"
+         class="inline-block bg-gradient-to-r from-yellow-400 via-yellow-500 to-yellow-600
+                text-black px-10 py-4 rounded-lg text-lg font-extrabold
+                hover:brightness-105 hover:scale-110 transition duration-300 ease-in-out
+                shadow-[0_8px_15px_rgba(255,193,7,0.4)] border-4 border-yellow-700
+                flex flex-col items-center">
+        🛒 Ativar Meus Rituais Agora
+        <span class="block text-sm font-normal mt-1 text-black/80">Entrega imediata por R$9,90 📥</span>
+      </a>
+
+      <!-- Botão Curioso -->
+      <a href="#conteudo"
+         class="inline-block border-2 border-yellow-500 text-yellow-500 px-10 py-4 rounded-lg text-lg font-bold
+                hover:bg-yellow-500 hover:text-black hover:scale-105 transition duration-300 ease-in-out
+                shadow-md flex flex-col items-center">
+        🔍 Espie os Rituais por Dentro
+        <span class="block text-sm font-normal mt-1 text-yellow-500/90">Veja os feitiços e símbolos secretos</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+    <!-- Seção Conteúdo -->
+    <section id="conteudo" class="py-16 px-6 bg-mystic">
+        <div class="container mx-auto">
+            <h2 class="title-font text-3xl md:text-4xl text-center text-gold mb-12">
+                O QUE VOCÊ ENCONTRARÁ NESTE GRIMÓRIO
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-black bg-opacity-70 rounded-lg p-6 border border-gold hover:border-white transition-all duration-300 hover:scale-105">
+                    <div class="text-gold text-4xl mb-4">🕯️</div>
+                    <h3 class="title-font text-xl text-gold mb-3">RITUAIS DE PROTEÇÃO</h3>
+                    <p>Técnicas poderosas para criar barreiras contra energias negativas, olho gordo e feitiçaria.</p>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="bg-black bg-opacity-70 rounded-lg p-6 border border-gold hover:border-white transition-all duration-300 hover:scale-105">
+                    <div class="text-gold text-4xl mb-4">💫</div>
+                    <h3 class="title-font text-xl text-gold mb-3">INVOCAÇÕES ESPIRITUAIS</h3>
+                    <p>Procedimentos seguros para contatar entidades espirituais e buscar orientação superior.</p>
+                </div>
+                
+                <!-- Card 3 -->
+                <div class="bg-black bg-opacity-70 rounded-lg p-6 border border-gold hover:border-white transition-all duration-300 hover:scale-105">
+                    <div class="text-gold text-4xl mb-4">⚡</div>
+                    <h3 class="title-font text-xl text-gold mb-3">PACTOS E PROMESSAS</h3>
+                    <p>A verdade sobre os acordos espirituais e como usá-los de forma ética e responsável.</p>
+                </div>
+                
+                <!-- Card 4 -->
+                <div class="bg-black bg-opacity-70 rounded-lg p-6 border border-gold hover:border-white transition-all duration-300 hover:scale-105">
+                    <div class="text-gold text-4xl mb-4">🔮</div>
+                    <h3 class="title-font text-xl text-gold mb-3">VISÃO E CLARIVIDÊNCIA</h3>
+                    <p>Métodos para desenvolver a intuição e obter respostas através de sonhos e visões.</p>
+                </div>
+                
+                <!-- Card 5 -->
+                <div class="bg-black bg-opacity-70 rounded-lg p-6 border border-gold hover:border-white transition-all duration-300 hover:scale-105">
+                    <div class="text-gold text-4xl mb-4">✨</div>
+                    <h3 class="title-font text-xl text-gold mb-3">ORAÇÕES PODEROSAS</h3>
+                    <p>Palavras de poder para diversas situações, com instruções precisas sobre seu uso.</p>
+                </div>
+                
+                <!-- Card 6 -->
+                <div class="bg-black bg-opacity-70 rounded-lg p-6 border border-gold hover:border-white transition-all duration-300 hover:scale-105">
+                    <div class="text-gold text-4xl mb-4">🌙</div>
+                    <h3 class="title-font text-xl text-gold mb-3">RITUAIS DE LUA</h3>
+                    <p>Práticas específicas para cada fase lunar, aumentando a eficácia dos trabalhos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Demonstração do Livro -->
+    <section class="py-16 px-6 bg-black bg-opacity-70">
+        <div class="container mx-auto">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10">
+                    <h2 class="title-font text-3xl md:text-4xl text-gold mb-6">
+                        UMA OBRA DE ARTE E PODER
+                    </h2>
+                    <p class="mb-6">
+                        Esta edição especial do Livro de São Cipriano não é apenas um compêndio de conhecimento, mas uma verdadeira obra de arte espiritual:
+                    </p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center"><span class="text-gold mr-2">✓</span> Capa em couro genuíno com gravações em dourado</li>
+                        <li class="flex items-center"><span class="text-gold mr-2">✓</span> Páginas em papel especial de alta gramatura</li>
+                        <li class="flex items-center"><span class="text-gold mr-2">✓</span> Ilustrações pintadas à mão</li>
+                        <li class="flex items-center"><span class="text-gold mr-2">✓</span> Fita marcadora de páginas em cetim</li>
+                        <li class="flex items-center"><span class="text-gold mr-2">✓</span> Embalagem protetora especial</li>
+                    </ul>
+                    <button class="bg-gold text-black px-8 py-3 rounded-lg font-bold glow-on-hover">
+                        QUERO MEU EXEMPLAR
+                    </button>
+                <!-- Seção de Páginas Internas do Livro -->
+<section id="internas" class="py-16 px-6 bg-black bg-opacity-80">
+  <div class="container mx-auto max-w-6xl">
+    <h2 class="text-3xl md:text-4xl text-gold text-center mb-12">
+      Páginas Internas do Grimório
+    </h2>
+
+    <div class="grid md:grid-cols-3 gap-8">
+   <!-- Página 1 -->
+<div class="relative">
+  <img src="img/edi3 (1).png"
+       alt="Página interna do Livro de São Cipriano - Ritual de proteção"
+       class="rounded-lg border-2 border-gold book-glow w-full">
+  <div class="absolute -bottom-5 -left-3 bg-black border border-gold rounded-lg p-3 shadow-lg">
+    <p class="text-sm text-white">
+      <span class="text-gold font-bold">DETALHE:</span> Ritual de proteção
+    </p>
+  </div>
+</div>
+
+<!-- Página 2 -->
+<div class="relative">
+  <img src="img/edi3 (2).png"
+       alt="Página interna do Livro de São Cipriano - Símbolos e invocações"
+       class="rounded-lg border-2 border-gold book-glow w-full">
+  <div class="absolute -bottom-5 -left-3 bg-black border border-gold rounded-lg p-3 shadow-lg">
+    <p class="text-sm text-white">
+      <span class="text-gold font-bold">DETALHE:</span> Símbolos e invocações
+    </p>
+  </div>
+</div>
+
+<!-- Página 3 -->
+<div class="relative">
+  <img src="img/edi3 (3).png"
+       alt="Página interna do Livro de São Cipriano - Diagramas secretos"
+       class="rounded-lg border-2 border-gold book-glow w-full">
+  <div class="absolute -bottom-5 -left-3 bg-black border border-gold rounded-lg p-3 shadow-lg">
+    <p class="text-sm text-white">
+      <span class="text-gold font-bold">DETALHE:</span> Diagramas secretos
+    </p>
+  </div>
+</div>
+
+
+    
+    
+
+    <!-- Seção Depoimentos -->
+    <section id="depoimentos" class="py-16 px-6 bg-gradient-to-b from-mystic to-black">
+        <div class="container mx-auto">
+            <h2 class="title-font text-3xl md:text-4xl text-center text-gold mb-12">
+                DEPOIMENTOS DE QUEM JÁ ADQUIRIU
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Depoimento 1 -->
+                <div class="testimonial-card p-6 rounded-lg relative overflow-hidden">
+                    <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-gold to-transparent"></div>
+                    <p class="italic mb-4">
+                        "Depois de fazer o ritual de proteção, minha vida mudou completamente. Problemas que persistiam há anos se resolveram em semanas. O livro chegou rapidamente e em perfeito estado."
+                    </p>
+                    <div class="flex items-center">
+                        <div class="bg-gold rounded-full w-12 h-12 flex items-center justify-center text-black font-bold mr-3">A.S.</div>
+                        <div>
+                            <p class="font-bold text-gold">Amanda S.</p>
+                            <p class="text-sm">São Paulo/SP</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Depoimento 2 -->
+                <div class="testimonial-card p-6 rounded-lg relative overflow-hidden">
+                    <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-gold to-transparent"></div>
+                    <p class="italic mb-4">
+                        "Eu era cético no começo, mas resolvi tentar. Fiz a oração para encontrar meu caminho e em menos de um mês surgiu a oportunidade profissional que eu tanto esperava."
+                    </p>
+                    <div class="flex items-center">
+                        <div class="bg-gold rounded-full w-12 h-12 flex items-center justify-center text-black font-bold mr-3">R.C.</div>
+                        <div>
+                            <p class="font-bold text-gold">Ricardo C.</p>
+                            <p class="text-sm">Belo Horizonte/MG</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Depoimento 3 -->
+                <div class="testimonial-card p-6 rounded-lg relative overflow-hidden">
+                    <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-gold to-transparent"></div>
+                    <p class="italic mb-4">
+                        "Como estudioso do ocultismo, posso afirmar que esta é a edição mais completa do Livro de São Cipriano que já vi. Os rituais são exatamente como descritos nos manuscritos antigos."
+                    </p>
+                    <div class="flex items-center">
+                        <div class="bg-gold rounded-full w-12 h-12 flex items-center justify-center text-black font-bold mr-3">E.M.</div>
+                        <div>
+                            <p class="font-bold text-gold">Eduardo M.</p>
+                            <p class="text-sm">Salvador/BA</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- Seção de Compra -->
+<section class="py-20 px-6 bg-mystic">
+  <div class="container mx-auto text-center">
+    
+    <!-- Título -->
+    <h2 class="title-font text-4xl md:text-5xl text-gold mb-4">
+      ADQUIRA SEU EXEMPLAR AGORA
+    </h2>
+    <p class="text-xl md:text-2xl text-white mb-10 max-w-2xl mx-auto">
+      Edição limitada do grimório mais temido e poderoso do ocultismo. Estoque quase esgotado!
+    </p>
+
+    <!-- Card com imagem + conteúdo -->
+    <div class="relative bg-black bg-opacity-70 p-10 rounded-2xl border-2 border-gold max-w-lg mx-auto shadow-2xl hover:scale-105 transition-transform duration-300">
+      
+      <!-- Selo Mais Vendido -->
+      <div class="absolute -top-4 -right-4 bg-red-700 text-white px-4 py-1 rotate-12 font-bold rounded shadow-lg text-sm">
+        🔥 MAIS VENDIDO
+      </div>
+
+      <!-- Imagem da Capa -->
+      <img 
+        src="edit1.png"
+        alt="Capa do Livro de São Cipriano" 
+        class="mx-auto mb-6 rounded-lg shadow-lg w-full max-w-xs"
+      />
+
+      <!-- Título e Preço -->
+      <h3 class="title-font text-3xl text-gold mb-2">LIVRO COMPLETO</h3>
+      <p class="text-5xl font-bold text-white mb-2">R$ 9,90</p>
+      <p class="text-gray-400 line-through mb-6">De R$ 197,90</p>
+
+      <!-- Benefícios -->
+      <ul class="text-left text-white mb-8 space-y-3">
+ 
+    <li class="flex items-start"><span class="text-gold mr-2">✓</span> Edição completa e sem censura</li>
+        <li class="flex items-start"><span class="text-gold mr-2">✓</span> Envio imediato após compra</li>
+        <li class="flex items-start"><span class="text-gold mr-2">✓</span> Garantia incondicional de 7 dias</li>
+        <li class="flex items-start"><span class="text-gold mr-2">✓</span> Acesso ao guia com instruções práticas</li>
+      </ul>
+
+     <a href="SEU-LINK-DE-COMPRA-AQUI" target="_blank"
+   class="inline-block w-full py-4 rounded-lg font-extrabold text-lg uppercase
+          bg-gradient-to-r from-yellow-400 via-orange-500 to-red-500
+          text-black shadow-lg
+          hover:from-yellow-500 hover:via-orange-600 hover:to-red-600
+          transition-all duration-300 ease-in-out">
+  COMPRAR AGORA
+</a>
+
+
+      <!-- Segurança -->
+      <div class="mt-4 flex items-center justify-center text-white text-sm">
+        <img src="https://placehold.co/20x20/2E003E/FFFFFF?text=🔒" alt="Cadeado" class="w-5 h-5 mr-2">
+        Compra 100% segura e criptografada
+      </div>
+    </div>
+
+    <!-- Prova Social -->
+    <div class="mt-6 bg-black bg-opacity-60 rounded-lg p-3 max-w-max mx-auto text-sm text-white flex items-center">
+      <span class="text-gold mr-2">✨</span>
+      Lucas (RJ) acabou de adquirir este livro.
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- Perguntas Frequentes -->
+<section class="py-16 px-6 bg-black bg-opacity-70">
+  <div class="container mx-auto max-w-4xl">
+    <h2 class="title-font text-3xl md:text-4xl text-center text-gold mb-12">
+      PERGUNTAS FREQUENTES
+    </h2>
+
+    <div class="space-y-4">
+      <!-- Pergunta 1 -->
+      <div class="border-b border-gold border-opacity-30 pb-4">
+        <button class="faq-toggle flex justify-between items-center w-full text-left">
+          <h3 class="title-font text-xl text-gold">O livro é mesmo autêntico?</h3>
+          <span class="text-gold text-2xl">+</span>
+        </button>
+        <div class="faq-content mt-2 hidden">
+          <p class="text-gray-300">
+            Sim, esta é uma edição fiel aos manuscritos originais do Livro de São Cipriano, traduzido diretamente por especialistas em textos antigos. Incluímos todas as partes, sem censura ou adaptações.
+          </p>
+        </div>
+      </div>
+
+      <!-- Pergunta 2 -->
+      <div class="border-b border-gold border-opacity-30 pb-4">
+        <button class="faq-toggle flex justify-between items-center w-full text-left">
+          <h3 class="title-font text-xl text-gold">Quanto tempo demora o envio?</h3>
+          <span class="text-gold text-2xl">+</span>
+        </button>
+        <div class="faq-content mt-2 hidden">
+          <p class="text-gray-300">
+          entrega imediata
+          </p>
+        </div>
+      </div>
+
+      <!-- Pergunta 3 -->
+      <div class="border-b border-gold border-opacity-30 pb-4">
+        <button class="faq-toggle flex justify-between items-center w-full text-left">
+          <h3 class="title-font text-xl text-gold">É seguro usar esses rituais?</h3>
+          <span class="text-gold text-2xl">+</span>
+        </button>
+        <div class="faq-content mt-2 hidden">
+          <p class="text-gray-300">
+            O livro inclui um guia completo de proteção e uso ético dos conhecimentos. Recomendamos começar pelos rituais mais simples e sempre seguir as orientações de proteção.
+          </p>
+        </div>
+      </div>
+
+      <!-- Pergunta 4 -->
+      <div class="border-b border-gold border-opacity-30 pb-4">
+        <button class="faq-toggle flex justify-between items-center w-full text-left">
+          <h3 class="title-font text-xl text-gold">Posso Desistir da compra se não gostar?</h3>
+          <span class="text-gold text-2xl">+</span>
+        </button>
+        <div class="faq-content mt-2 hidden">
+          <p class="text-gray-300">
+            Sim, oferecemos garantia, Se por qualquer motivo você não estiver satisfeito, basta nos avisar e devolveremos todo seu dinheiro.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SCRIPT -->
+<script>
+  document.querySelectorAll(".faq-toggle").forEach((button) => {
+    button.addEventListener("click", () => {
+      const content = button.nextElementSibling;
+      const icon = button.querySelector("span");
+
+      const isOpen = !content.classList.contains("hidden");
+
+      // Fecha todos os outros
+      document.querySelectorAll(".faq-content").forEach((el) => el.classList.add("hidden"));
+      document.querySelectorAll(".faq-toggle span").forEach((el) => (el.textContent = "+"));
+
+      // Abre apenas o clicado
+      if (!isOpen) {
+        content.classList.remove("hidden");
+        icon.textContent = "−";
+      }
+    });
+  });
+</script>
+
+
+    <!-- WhatsApp Float -->
+    <a href="#whatsapp" class="fixed bottom-6 right-6 bg-green-600 text-white p-3 rounded-full shadow-lg hover:bg-green-700 transition z-50">
+        <div class="relative">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.479 5.093 1.479h.005c5.412 0 9.818-4.407 9.818-9.819 0-5.412-4.406-9.818-9.818-9.818-5.412 0-9.818 4.406-9.818 9.818 0 2.225.736 4.286 1.979 5.931l-1.354 4.931 4.945-1.521zm11.397-6.709c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.253-.462-2.386-1.475-.881-.783-1.477-1.753-1.65-2.049-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.612-.916-2.206-.242-.579-.487-.501-.669-.51-.172-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.198 5.076 4.487.709.306 1.263.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
+            </svg>
+            <span class="absolute -top-2 -right-2 bg-red-600 text-white text-xs font-bold rounded-full h-6 w-6 flex items-center justify-center">1</span>
+        </div>
+    </a>
+<!-- FIM: Seção Conteúdo do Livro -->
+
+
+    <!-- Rodapé -->
+    <footer class="bg-black py-12 px-6 border-t border-gold border-opacity-30">
+        <div class="container mx-auto">
+            <div class="flex flex-col md:flex-row justify-between mb-8">
+                <div class="mb-6 md:mb-0">
+                    <h3 class="title-font text-xl text-gold mb-4">SANCTUS CYPRIANUS</h3>
+                    <p class="max-w-xs text-sm">
+                        Especialistas em obras raras de ocultismo e espiritualidade.
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-8">
+                    <div>
+                        <h4 class="title-font text-gold mb-3">LINKS</h4>
+                        <ul class="space-y-2 text-sm">
+                            <li><a href="#livro" class="hover:text-gold transition">O Livro</a></li>
+                            <li><a href="#conteudo" class="hover:text-gold transition">Conteúdo</a></li>
+                            <li><a href="#depoimentos" class="hover:text-gold transition">Depoimentos</a></li>
+                            <li><a href="#garantia" class="hover:text-gold transition">Garantia</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h4 class="title-font text-gold mb-3">ATENDIMENTO</h4>
+                        <ul class="space-y-2 text-sm">
+                            <li>WhatsApp: (21) 98765-4321</li>
+                            <li>Email: contato@sancipriano.com</li>
+                            <li>Horário: 09h-18h (seg-sex)</li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h4 class="title-font text-gold mb-3">INFORMAÇÕES</h4>
+                        <ul class="space-y-2 text-sm">
+                            <li><a href="#" class="hover:text-gold transition">Política de Privacidade</a></li>
+                            <li><a href="#" class="hover:text-gold transition">Termos de Uso</a></li>
+                            <li><a href="#" class="hover:text-gold transition">Aviso Legal</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="pt-6 border-t border-gold border-opacity-20 text-sm text-center">
+                <p>
+                    AVISO: Este site e o produto oferecido têm caráter espiritual e cultural. Os resultados podem variar de pessoa para pessoa.
+                </p>
+                <p class="mt-2">
+                    © 2023 Sanctus Cyprianus. Todos os direitos reservados.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Animação para as perguntas frequentes
+        document.querySelectorAll('#faq button').forEach(button => {
+            button.addEventListener('click', () => {
+                const answer = button.nextElementSibling;
+                const isHidden = answer.classList.contains('hidden');
+                
+                // Fecha todas as respostas primeiro
+                document.querySelectorAll('#faq div div').forEach(ans => {
+                    ans.classList.add('hidden');
+                    ans.previousElementSibling.querySelector('span').textContent = '+';
+                });
+                
+                // Abre apenas a resposta clicada se estava fechada
+                if(isHidden) {
+                    answer.classList.remove('hidden');
+                    button.querySelector('span').textContent = '-';
+                }
+            });
+        });
+        
+        // Contador regressivo (exemplo)
+        function updateCounter() {
+            const counter = document.getElementById('stock-counter');
+            if(counter) {
+                const current = parseInt(counter.textContent);
+                if(current > 1) {
+                    counter.textContent = (current - 1).toString();
+                }
+            }
+        }
+        
+        // Atualiza a cada 30 minutos (apenas exemplo)
+        setInterval(updateCounter, 1800000);
+        
+        // Mostrar notificação de compra recente a cada 8 minutos
+        function showRecentPurchase() {
+            const names = ['Camila (SP)', 'Rodrigo (RJ)', 'Fernanda (MG)', 'Carlos (BA)', 'Patrícia (RS)'];
+            const cities = ['São Paulo', 'Rio de Janeiro', 'Belo Horizonte', 'Salvador', 'Porto Alegre'];
+            const notification = document.querySelector('.recent-purchase');
+            
+            if(notification) {
+                const randomName = names[Math.floor(Math.random() * names.length)];
+                const randomCity = cities[Math.floor(Math.random() * cities.length)];
+                notification.textContent = `${randomName} (${randomCity}) acabou de adquirir este livro!`;
+                
+                notification.classList.remove('hidden');
+                notification.classList.add('animate-pulse');
+                
+                setTimeout(() => {
+                    notification.classList.remove('animate-pulse');
+                }, 2000);
+                
+                setTimeout(() => {
+                    notification.classList.add('hidden');
+                }, 8000);
+            }
+        }
+        
+        // Mostrar a cada 8 minutos
+        setInterval(showRecentPurchase, 480000);
+        // Mostrar imediatamente ao carregar
+        setTimeout(showRecentPurchase, 3000);
+    </script>
+    <script>
+  document.querySelectorAll("section button").forEach(button => {
+    button.addEventListener("click", () => {
+      const content = button.nextElementSibling;
+      const icon = button.querySelector("span");
+
+      // Fecha todas as outras respostas
+      document.querySelectorAll("section button").forEach(btn => {
+        if (btn !== button) {
+          btn.nextElementSibling.classList.add("hidden");
+          btn.querySelector("span").textContent = "+";
+        }
+      });
+
+      // Alterna visibilidade da resposta clicada
+      if (content.classList.contains("hidden")) {
+        content.classList.remove("hidden");
+        icon.textContent = "−";
+      } else {
+        content.classList.add("hidden");
+        icon.textContent = "+";
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
